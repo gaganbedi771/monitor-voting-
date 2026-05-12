@@ -1,0 +1,181 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  min-height: 100vh;
+  padding: 30px 20px;
+  color: #e0e0e0;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+
+}
+
+header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+header h2 {
+ font-size: 28px;
+ font-weight: 800;
+ color: white;
+ letter-spacing: 1px;
+}
+
+header p {
+  
+  margin-top: 8px;
+   background: rgb(94, 170, 194);
+  border: 1px solid rgba(99, 179, 237, 0.35);
+  color: rgb(202, 255, 255);
+  display: inline-block;
+   font-size: 13px;
+  padding: 5px 18px;
+  border-radius: 20px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  /* align-items: center; */
+  
+ border: 1px solid white;
+ border-radius: 14px;
+ background: rgba(255, 255, 255, 0.06);
+ padding: 16px 50px;
+  margin: 20px auto;
+    max-width: 400px;
+
+}
+
+form label{
+  font-size: 14px;
+  color: #a0aec0;
+  margin-bottom: 2px;
+}
+
+form input, form select{
+  margin-bottom: 7px;
+  border: 1px solid white;
+  border-radius: 8px;
+  padding: 2px 7px;
+  font-size: 14px;
+}
+
+form input::placeholder {
+  color: #000000;
+  text-decoration: solid;
+}
+
+form input:focus,
+form select:focus {
+  outline: none;
+  border-color: #5dc05a;
+}
+
+
+form button {
+    font-weight: 600;
+  font-size: 13px;
+  padding: 9px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: rgb(229, 229, 231);
+  color: rgb(37, 66, 104);
+  
+}
+
+form button:hover {
+  background: white;
+  transform: scale(1.05);
+  
+}
+ 
+form button:active {
+  transform: scale(0.95);
+}
+
+
+.candiate-section{
+
+  max-width: 900px;
+  margin: 0 auto;
+
+}
+
+.candiate-section h3{  font-size: 11px;
+  letter-spacing: 2px;
+  
+  color: #718096;
+  margin-bottom: 14px;}
+
+.candidates-list{
+ display: flex;
+ justify-content: space-around;
+  gap: 16px;
+}
+
+.candidate-card{
+
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid white;
+  border-radius: 14px;
+  padding: 16px;
+  width: 25%;
+
+}
+
+.candidate-card:hover {
+  transform: scale(1.15);
+}
+
+.candidate-name{
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.vote-count{
+font-size: 13px;
+  color: #a0aec0;
+  margin-bottom: 12px;
+}
+
+.voters-list{
+max-height: 160px;
+  overflow-y: auto;
+}
+
+
+.voter-row{
+display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 8px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.voter-name{
+    font-size: 12px;
+  color: rgb(238, 236, 236);
+}
+
+.delete-btn{
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 5px;
+cursor: pointer;
+background-color: rgba(255, 0, 0, 0.05);
+color: #c4e4c3;
+}
+
+.delete-btn:hover {
+  transform: scale(0.90);
+}
